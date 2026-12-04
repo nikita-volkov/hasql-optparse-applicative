@@ -1,3 +1,7 @@
+# v0.9.1.3
+
+- Support `hasql-2.2` and `hasql-pool-1.7`.
+
 # v0.9.1.2
 
 - Support `hasql-2.1` and `hasql-pool-1.6`.
